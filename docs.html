@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Mono:wght@300;400;500;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/assets/css/site.css" />
+<script defer src="/assets/js/stars.js"></script>
+<script defer src="/assets/js/layout.js"></script>
+<title>Getting Started — HalfBuilder</title>
+</head>
+<body class="hb">
+<canvas id="starfield" aria-hidden="true"></canvas>
+<div class="nebula" aria-hidden="true">
+  <div class="nb nb1"></div>
+  <div class="nb nb2"></div>
+  <div class="nb nb3"></div>
+</div>
+<header id="hb-header"></header>
+<main class="hb-main">
+  <div class="hb-container">
+    <section class="hb-panel">
+      <div class="hb-panel-inner">
+        <p class="kicker">Docs</p>
+        <h1 class="h1">GETTING STARTED</h1>
+        <p class="lead">What HalfBuilder is, how it works, and how to use it without guessing.</p>
+        <div class="section">
+          <h2>In 60 seconds</h2>
+          <p><strong>What it is:</strong> A local Electron IDE with an agent bound to your file + terminal + workspace law.</p>
+          <p><strong>What it's not:</strong> A browser chatbot, a plugin with no context, or a "toy assistant."</p>
+        </div>
+        <div class="section">
+          <h2>Core Model (the three truths)</h2>
+          <ul>
+            <li><strong>Active file is truth.</strong> The open tab is the working source of truth.</li>
+            <li><strong>Terminal is evidence.</strong> Output isn't optional context—it's required.</li>
+            <li><strong>Workspace is sovereign.</strong> The agent cannot step outside your root folder.</li>
+          </ul>
+        </div>
+        <div class="section">
+          <h2>Safety model</h2>
+          <ul>
+            <li>The agent proposes actions in a structured format</li>
+            <li>You control what gets applied</li>
+            <li>Boundaries prevent "wandering writes"</li>
+            <li>Rate limits + verification protect accounts</li>
+          </ul>
+        </div>
+        <div class="section">
+          <h2>Ready to boot the agent?</h2>
+          <p><a href="/auth/signup.html" class="btn primary">Sign up</a></p>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+<footer id="hb-footer"></footer>
+</body>
+</html>

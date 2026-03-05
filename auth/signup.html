@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Mono:wght@300;400;500;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/assets/css/site.css" />
+<script defer src="/assets/js/stars.js"></script>
+<script defer src="/assets/js/layout.js"></script>
+<title>Create Account — HalfBuilder</title>
+</head>
+<body class="hb">
+<canvas id="starfield" aria-hidden="true"></canvas>
+<div class="nebula" aria-hidden="true">
+  <div class="nb nb1"></div>
+  <div class="nb nb2"></div>
+  <div class="nb nb3"></div>
+</div>
+<header id="hb-header"></header>
+<main class="hb-main">
+  <div class="hb-container">
+    <section class="hb-panel">
+      <div class="hb-panel-inner">
+        <p class="kicker">Account</p>
+        <h1 class="h1">CREATE ACCOUNT</h1>
+        <p class="lead">Use your email to create an account. We'll send a verification link to confirm it's you.</p>
+        <form id="signup-form" class="form" style="max-width:400px; margin-top:22px;">
+          <label>Email <input type="email" name="email" required></label>
+          <button type="submit" class="btn primary">Send verification link</button>
+          <p class="note">By continuing, you agree to the <a href="/legal/terms.html">Terms</a> and <a href="/legal/privacy.html">Privacy Policy</a>.</p>
+          <p id="form-status" class="note"></p>
+        </form>
+      </div>
+    </section>
+  </div>
+</main>
+<footer id="hb-footer"></footer>
+<script>
+document.getElementById('signup-form').addEventListener('submit', function(e){
+  e.preventDefault();
+  document.getElementById('form-status').textContent = 'Verification link will be sent. (Backend not yet connected.)';
+  document.getElementById('form-status').style.color = 'var(--phosphor)';
+});
+</script>
+</body>
+</html>
